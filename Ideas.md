@@ -1,4 +1,4 @@
-The game is a bleak commentary on modern life (and perhaps gaming), thinly disguised as fun.
+The game is a bleak commentary on modern life (and perhaps gaming), disguised as fun.
 
 There will be elements of behavior modification, mind control, trickery; in theme and game-play.
 
