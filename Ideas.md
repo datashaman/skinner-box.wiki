@@ -32,7 +32,7 @@ Angering or pleasing them will affect how the pigeon is treated / rewarded / pun
 
 # Motivating Factors
 
-The original Skinner Boxes had some or all of the following:
+The [Skinner Box](https://en.wikipedia.org/wiki/Operant_conditioning_chamber) had some or all of the following:
 
 * Speakers
 * Lights
