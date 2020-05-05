@@ -29,3 +29,13 @@ The higher-level emotional and intellectual needs are highlighted during cut-sce
 The pigeon also develops relationships with (perhaps) specific researchers.
 
 Angering or pleasing them will affect how the pigeon is treated / rewarded / punished.
+
+# Motivating Factors
+
+The original Skinner Box had:
+
+* Loudspeakers
+* Lights
+* Electrified grid floor
+
+The subject would use a response lever as part of the experiment. The subject was rewarded with food from a dispenser within the box. 
