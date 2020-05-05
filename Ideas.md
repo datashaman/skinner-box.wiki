@@ -1,5 +1,7 @@
 The game is a bleak commentary on modern life (and perhaps gaming), thinly disguised as fun.
 
+There will be elements of behavior modification, mind control, trickery; this is in theme and also in game-play.
+
 # Hierarchy of Needs
 
 The bases of the pyramid of needs are directly attacked and manipulated in order to get the response required from the pigeon, and hence the player.
