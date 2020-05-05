@@ -34,7 +34,7 @@ The box.
 
 ## Target Audience
 
-* Mobile platform
+* Mobile platform (ideally, desktop to start with though).
 * Dopamine addicts
 * Cookie Clicker players
 
