@@ -34,9 +34,14 @@ The box.
 
 ## Target Audience
 
-* Mobile platform (ideally, desktop to start with though).
 * Dopamine addicts
 * Cookie Clicker players
+
+## Target Platform
+
+* I think VR would be amazing. But I don't know how nor do I have the equipment (yet).
+* Mobile platform because of touch.
+* Probably be desktop for first iterations, though.
 
 **TBD**
 
