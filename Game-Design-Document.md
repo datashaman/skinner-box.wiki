@@ -2,7 +2,7 @@
 
 ## Concept
 
-You are a research pigeon in a **Skinner Box**, given various tasks to complete.
+You are a research pigeon in a **[Skinner Box](https://en.wikipedia.org/wiki/Operant_conditioning_chamber)**, given various tasks to complete.
 
 ## Genre
 
