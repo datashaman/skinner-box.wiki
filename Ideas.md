@@ -23,3 +23,5 @@ The manipulation of the above has an effect on the following:
 ## Higher Needs
 
 The higher-level emotional and intellectual needs are highlighted during cut-scenes.
+
+The pigeon also develops relationships with (perhaps) specific researchers. Angering or pleasing them will make things happen.
