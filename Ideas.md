@@ -1,6 +1,6 @@
 The game is a bleak commentary on modern life (and perhaps gaming), thinly disguised as fun.
 
-There will be elements of behavior modification, mind control, trickery; in theme and also in game-play.
+There will be elements of behavior modification, mind control, trickery; in theme and game-play.
 
 # Hierarchy of Needs
 
