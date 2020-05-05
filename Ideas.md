@@ -32,11 +32,13 @@ Angering or pleasing them will affect how the pigeon is treated / rewarded / pun
 
 # Motivating Factors
 
-The original Skinner Box had:
+The original Skinner Boxes had some or all of the following:
 
-* Loudspeakers
+* Speakers
 * Lights
 * Electrified grid floor
 * Temperature control
+* Response lever/s
+* Feeder/s
 
-The subject would use a response lever as part of the experiment. The subject was rewarded with food from a dispenser within the box. 
+The subject would use responses lever as part of the experiment. The subject would be rewarded with food from a feeder in the box.
