@@ -37,5 +37,6 @@ The original Skinner Box had:
 * Loudspeakers
 * Lights
 * Electrified grid floor
+* Temperature control
 
 The subject would use a response lever as part of the experiment. The subject was rewarded with food from a dispenser within the box. 
