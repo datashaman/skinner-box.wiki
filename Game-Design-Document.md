@@ -34,9 +34,9 @@ The box.
 
 ## Target Audience
 
-* Cookie Clicker players
 * Mobile platform
 * Dopamine addicts
+* Cookie Clicker players
 
 **TBD**
 
