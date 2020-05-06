@@ -4,7 +4,7 @@ There will be elements of behavior modification, mind control, trickery; in them
 
 # Hierarchy of Needs
 
-The bases of the [pyramid of needs][2] are directly attacked and manipulated in order to get the response required from the pigeon, and hence the player.
+The bases of the pyramid of needs are directly attacked and manipulated in order to get the response required from the pigeon, and hence the player.
 
 ## Physiological Needs
 
@@ -30,7 +30,7 @@ Angering or pleasing them will affect how the pigeon is treated / rewarded / pun
 
 # Motivating Factors
 
-The [Skinner Box](https://en.wikipedia.org/wiki/Operant_conditioning_chamber) had some or all of the following:
+The Skinner Box had some or all of the following:
 
 * Speakers
 * Lights
@@ -39,12 +39,13 @@ The [Skinner Box](https://en.wikipedia.org/wiki/Operant_conditioning_chamber) ha
 * Response lever/s
 * Feeder/s
 
-The subject would use response levers as part of the experiment; usually persuaded by various [^3](schedules of reinforcement) to do so. The subject would be rewarded with food from a feeder in the box.
+The subject would use response levers as part of the experiment; usually persuaded by various schedules of reinforcement to do so. The subject would be rewarded with food from a feeder in the box.
 
 # Links
 
-[^1]: [Operant Conditioning](https://en.wikipedia.org/wiki/Operant_conditioning)
-[^2]: [B.F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)
-[^3]: [Reinforcement Schedules](https://en.wikipedia.org/wiki/Reinforcement#Intermittent_reinforcement;_schedules)
-[4]: https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs "Maslow's Hierarchy of Needs"
+* [Skinner Box](https://en.wikipedia.org/wiki/Operant_conditioning_chamber)
+* [Operant Conditioning](https://en.wikipedia.org/wiki/Operant_conditioning)
+* [B.F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)
+* [Reinforcement Schedules](https://en.wikipedia.org/wiki/Reinforcement#Intermittent_reinforcement;_schedules)
+* [Maslow's Hierarchy of Needs](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
 
