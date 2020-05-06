@@ -48,6 +48,8 @@ The subject would use response levers as part of the experiment; usually persuad
 * [B.F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)
 * [Reinforcement Schedules](https://en.wikipedia.org/wiki/Reinforcement#Intermittent_reinforcement;_schedules)
 * [Maslow's Hierarchy of Needs](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
+* [Incremental Game](https://en.wikipedia.org/wiki/Incremental_game)
+* [Cookie Clicker](https://en.wikipedia.org/wiki/Cookie_Clicker) - [game](https://orteil.dashnet.org/cookieclicker/)
 
 # Articles
 
