@@ -62,3 +62,7 @@ The subject would use response levers as part of the experiment; usually persuad
 # Books
 
 * [Designing Games: A Guide to Engineering Experiences](https://www.goodreads.com/book/show/19032147-designing-games)
+
+# Videos
+
+* [Meta-Game Design: Reward Systems that Drive Engagement](https://www.gdcvault.com/play/1012242/Meta-Game-Design-Reward-Systems)
