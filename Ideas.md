@@ -41,15 +41,16 @@ The Skinner Box had some or all of the following:
 
 The subject would use response levers as part of the experiment; usually persuaded by various schedules of reinforcement to do so. The subject would be rewarded with food from a feeder in the box.
 
-# Links
+# Reading Material
 
 * [Skinner Box](https://en.wikipedia.org/wiki/Operant_conditioning_chamber)
 * [Operant Conditioning](https://en.wikipedia.org/wiki/Operant_conditioning)
 * [B.F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)
 * [Reinforcement Schedules](https://en.wikipedia.org/wiki/Reinforcement#Intermittent_reinforcement;_schedules)
 * [Maslow's Hierarchy of Needs](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
+* [Compulsion](https://www.gamasutra.com/blogs/NeilsClark/20140208/210346/Compulsion.php)
+* [The Curse of Cow Clicker: How a Cheeky Satire Became a Videogame Hit](https://www.wired.com/2011/12/ff-cowclicker/)
 
-# References
+# Books
 
-* [Designing Games: A Guide to Engineering Experiences by Tynan Sylvester](https://www.goodreads.com/book/show/19032147-designing-games)
-* [Compulsion by Neils Clark](https://www.gamasutra.com/blogs/NeilsClark/20140208/210346/Compulsion.php)
+* [Designing Games: A Guide to Engineering Experiences](https://www.goodreads.com/book/show/19032147-designing-games)
