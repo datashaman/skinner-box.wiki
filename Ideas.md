@@ -52,4 +52,4 @@ The subject would use response levers as part of the experiment; usually persuad
 # References
 
 * [Designing Games: A Guide to Engineering Experiences](https://www.goodreads.com/book/show/19032147-designing-games)
-
+* [Compulsion by Neils Clark](https://www.gamasutra.com/blogs/NeilsClark/20140208/210346/Compulsion.php)
