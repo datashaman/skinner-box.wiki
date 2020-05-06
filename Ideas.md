@@ -49,3 +49,7 @@ The subject would use response levers as part of the experiment; usually persuad
 * [Reinforcement Schedules](https://en.wikipedia.org/wiki/Reinforcement#Intermittent_reinforcement;_schedules)
 * [Maslow's Hierarchy of Needs](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
 
+# References
+
+* [Designing Games: A Guide to Engineering Experiences](https://www.goodreads.com/book/show/19032147-designing-games)
+
