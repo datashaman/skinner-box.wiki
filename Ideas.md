@@ -42,3 +42,8 @@ The [Skinner Box](https://en.wikipedia.org/wiki/Operant_conditioning_chamber) ha
 * Feeder/s
 
 The subject would use responses lever as part of the experiment. The subject would be rewarded with food from a feeder in the box.
+
+# Links
+
+[Operant Conditioning](https://en.wikipedia.org/wiki/Operant_conditioning)
+[B.F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)
