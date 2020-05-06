@@ -6,8 +6,6 @@ There will be elements of behavior modification, mind control, trickery; in them
 
 The bases of the pyramid of needs are directly attacked and manipulated in order to get the response required from the pigeon, and hence the player.
 
-https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs
-
 ## Physiological Needs
 
 These are toyed with during the main game. The player must maintain appropriate levels of:
@@ -48,3 +46,5 @@ The subject would use response levers as part of the experiment; usually persuad
 [Operant Conditioning](https://en.wikipedia.org/wiki/Operant_conditioning)
 [B.F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner)
 [Reinforcement Schedules](https://en.wikipedia.org/wiki/Reinforcement#Intermittent_reinforcement;_schedules)
+[Maslow's Hierarchy of Needs](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
+
