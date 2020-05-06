@@ -52,6 +52,7 @@ The subject would use response levers as part of the experiment; usually persuad
 # Articles
 
 * [Compulsion](https://www.gamasutra.com/blogs/NeilsClark/20140208/210346/Compulsion.php)
+* [Cow Clicker: A Facebook Game about Facebook Games](http://bogost.com/blog/cow_clicker_1/)
 * [The Curse of Cow Clicker: How a Cheeky Satire Became a Videogame Hit](https://www.wired.com/2011/12/ff-cowclicker/)
 
 # Books
